@@ -1,23 +1,24 @@
-# 📊 Power BI Sales Dashboard
+📊 Power BI Sales Dashboard
 
-This project contains an interactive Power BI dashboard that analyzes key
-sales KPIs including revenue trends, regional performance, product category
-analysis, and customer segmentation.
+This project focuses on building an interactive Power BI dashboard to analyze key sales performance metrics and generate actionable business insights.
 
-## Features
-- KPI Cards (Revenue, Qty, Customers)
-- Region-wise revenue comparison
-- Product category performance
-- Sales trends over time
-- Interactive filters
+The dashboard provides a comprehensive view of revenue trends, regional performance, product category analysis, and customer behavior to support data-driven decision-making.
 
-## File Structure
-- `Power-BiDashboard.pbix` → Main dashboard file
+Key Features:
+• KPI cards displaying Revenue, Quantity Sold, and Customer Count
+• Region-wise revenue comparison
+• Product category performance analysis
+• Sales trends over time
+• Interactive filters for dynamic analysis
 
-## Tools Used
-- Power BI Desktop
-- Excel/CSV (as datasource)
+Tools & Technologies:
+• Power BI Desktop
+• Excel / CSV files as data sources (Orders.csv, Details.csv)
 
-### How to Open
-1. Download the `.pbix` file
-2. Open with Power BI Desktop
+File Structure:
+• Power-BiDashboard.pbix – Main Power BI dashboard file
+
+How to Use:
+1. Download the .pbix file
+2. Open it using Power BI Desktop
+3. Explore insights using interactive visuals and filters
